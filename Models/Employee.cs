@@ -14,5 +14,10 @@ namespace EmployeeManagerApp.Models
 
         [Range(0, 1000000)]
         public decimal Salary { get; set; }
+
+        public decimal CalculateAnnualBonus()
+        {
+            return Salary * 0.10m;
+        }
     }
 }
